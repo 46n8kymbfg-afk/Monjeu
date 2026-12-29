@@ -1,0 +1,18 @@
+<!doctype html>
+<html lang="fr">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<title>Mon jeu</title>
+<body style="font-family:sans-serif;text-align:center;padding-top:80px">
+<h1>Touchez le bouton !</h1>
+<h2 id="score">0</h2>
+<button id="b" style="font-size:40px;padding:40px">📱</button>
+<script>
+let n = 0;
+document.getElementById('b').onclick = () => {
+  document.getElementById('score').textContent = ++n;
+};
+</script>
+</body>
+</html>
